@@ -1,28 +1,49 @@
 # Visual Geography
 
-A personal photography project about moving through the Bay Area in summer 2026.
+An interactive photographic essay exploring the Bay Area in summer 2026.
 
-The site presents the same body of photographs in two different ways:
+[**View the live website →**](https://evak37.github.io/)
 
-- **Five Places We’ve been** — Berkeley, Oakland, Hayward, Niles, and SF Richmond, organized geographically.
-- **Another Sequence of Summer…** — an authored sequence that reorganizes selected photographs beyond place and chronology.
+## About
 
-The website is designed as part photo essay, part digital publication. It uses full-screen imagery, scroll-based transitions, an interactive summer flower accordion, layered photographic compositions, and a horizontal sequence viewer.
+Visual Geography explores how photographs can be organized,
+experienced, and interpreted through different visual sequences.
 
-## Live site
+The website presents two perspectives on the same collection:
 
-**https://evak37.github.io/**
+- **Five Places We've Been** — a geographical exploration of
+  Berkeley, Oakland, Hayward, Niles, and San Francisco's Richmond District.
+- **Another Sequence of Summer…** — a curated photographic sequence
+  that moves beyond geography and chronology.
 
-## Built with
+The project combines photography, visual storytelling,
+and interactive web design.
 
-- HTML
-- CSS
-- Vanilla JavaScript
-- GitHub Pages
+## Features
 
-No framework or build step is required.
+- Full-screen photographic compositions
+- Scroll-snapped page transitions
+- Interactive, hover-responsive flower accordion
+- Layered geographical previews
+- Keyboard and swipe navigation
+- Horizontal photographic sequences
+- Responsive desktop and mobile layouts
 
-## Structure
+## Technical Implementation
+
+- **HTML:** Multi-page structure and content organization
+- **CSS:** Responsive layouts, transitions, and scroll snapping
+- **JavaScript:** Interactive navigation, dynamic image sequences,
+  and event handling
+- **GitHub Pages:** Static website deployment
+
+Photographs are managed through shared JavaScript data,
+allowing images to be reused across different views without
+duplicating image files.
+
+The website is built without external frameworks or build tools.
+
+## Project Structure
 
 ```text
 /
@@ -33,28 +54,13 @@ No framework or build step is required.
 ├── css/
 ├── js/
 └── images/
-    ├── berkeley/
-    ├── oakland/
-    ├── hayward/
-    ├── niles/
-    ├── richmond/
-    └── flowers/
 ```
 
-Photographs are stored once and reused across different views and sequences through shared JavaScript data rather than duplicated image files.
+## Project Status
 
-## Interaction
+An ongoing personal project exploring photography,
+visual sequencing, and interactive digital experiences.
 
-- Full-screen landing image
-- Scroll-snapped sections
-- Hover-responsive flower accordion
-- Layered place previews
-- Keyboard / swipe place navigation
-- Horizontal photographic sequence
-- Responsive layouts for desktop and mobile
+## Copyright
 
-## Notes
-
-This site is a continuing personal project. Layout, sequencing, and interactions may change as the edit develops.
-
-© Eva K.
+© 2026 Eva Kuang. All rights reserved.
