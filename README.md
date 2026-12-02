@@ -20,6 +20,10 @@ The website presents the photo collection in two ways:
 
 ![Home](images/screenshots/landing.png)
 
+### Interactive Photo Gallery
+
+![Flowers](images/screenshots/flowers.png)
+
 ### Places
 
 ![Places](images/screenshots/places.png)
@@ -28,9 +32,6 @@ The website presents the photo collection in two ways:
 
 ![Hayward](images/screenshots/hayward.png)
 
-### Interactive Photo Gallery
-
-![Flowers](images/screenshots/flowers.png)
 
 ## Features
 
