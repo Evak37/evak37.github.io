@@ -1,66 +1,43 @@
 # Visual Geography
 
-An interactive photographic essay exploring the Bay Area in summer 2026.
+A personal photography website featuring photographs taken
+around the Bay Area during summer 2026.
 
-[**View the live website →**](https://evak37.github.io/)
+**Live website:** [evak37.github.io](https://evak37.github.io/)
 
 ## About
 
-Visual Geography explores how photographs can be organized,
-experienced, and interpreted through different visual sequences.
+The website presents the photo collection in two ways:
 
-The website presents two perspectives on the same collection:
+- **Places:** Photographs organized by location — Berkeley,
+  Oakland, Hayward, Niles, and San Francisco's Richmond District.
+- **Sequence:** A curated selection of photographs presented
+  independently of their geographical locations.
 
-- **Five Places We've Been** — a geographical exploration of
-  Berkeley, Oakland, Hayward, Niles, and San Francisco's Richmond District.
-- **Another Sequence of Summer…** — a curated photographic sequence
-  that moves beyond geography and chronology.
+## Preview
 
-The project combines photography, visual storytelling,
-and interactive web design.
+### Home
+
+![Home](images/screenshots/landing.png)
+
+### Places
+
+![Places](images/screenshots/places.png)
+
+### Location Page
+
+![Hayward](images/screenshots/hayward.png)
+
+### Interactive Photo Gallery
+
+![Flowers](images/screenshots/flowers.png)
 
 ## Features
 
-- Full-screen photographic compositions
-- Scroll-snapped page transitions
-- Interactive, hover-responsive flower accordion
-- Layered geographical previews
-- Keyboard and swipe navigation
-- Horizontal photographic sequences
-- Responsive desktop and mobile layouts
+- Full-screen photography layouts
+- Scroll-based navigation and transitions
+- Interactive image galleries
+- Keyboard and touch navigation
+- Responsive layouts
 
-## Technical Implementation
-
-- **HTML:** Multi-page structure and content organization
-- **CSS:** Responsive layouts, transitions, and scroll snapping
-- **JavaScript:** Interactive navigation, dynamic image sequences,
-  and event handling
-- **GitHub Pages:** Static website deployment
-
-Photographs are managed through shared JavaScript data,
-allowing images to be reused across different views without
-duplicating image files.
-
-The website is built without external frameworks or build tools.
-
-## Project Structure
-
-```text
-/
-├── index.html
-├── visual-geography.html
-├── place.html
-├── final-sequence.html
-├── css/
-├── js/
-└── images/
-```
-
-## Project Status
-
-An ongoing personal project exploring photography,
-visual sequencing, and interactive digital experiences.
-
-## Copyright
-
-© 2026 Eva Kuang. All rights reserved.
+© 2026 Eva Kuang.
